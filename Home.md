@@ -2,10 +2,10 @@
 { 
   'name':
   'description':
-  'website':
-  'twitter':
   'email':
   'linkedin':
+  'website':
+  'twitter':
   'gravatar-url':
   'image-url':
   'ssb':
