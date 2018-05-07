@@ -2,6 +2,7 @@
 { 
   'name':
   'description':
+  'quote':
   'email':
   'linkedin':
   'website':
