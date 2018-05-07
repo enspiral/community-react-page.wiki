@@ -7,10 +7,11 @@
   'linkedin':
   'website':
   'twitter':
-  'gravatar-url':
-  'image-url':
+  'gravatarUrl':
+  'imageUrl':
   'ssb':
   'venture':
+  'ventureUrl':
   'role':
 }
 ```
