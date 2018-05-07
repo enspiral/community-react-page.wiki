@@ -1,0 +1,15 @@
+```
+{ 
+  'name':
+  'description':
+  'website':
+  'twitter':
+  'email':
+  'linkedin':
+  'gravatar-url':
+  'image-url':
+  'ssb':
+  'venture':
+  'role':
+}
+```
